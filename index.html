@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cемиохин Николай</title>
+    <meta name="description" content="Пряное оливковое масло для салатов от R.olio">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=El+Messiri:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="js/animation.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/browser-check.js" defer></script>
+</head>
+<body>
+    <!-- Skip link для доступности -->
+    <a href="#main-content" class="skip-link" tabindex="0">Перейти к основному содержанию</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Logo с изображениями из макета -->
+                <div class="logo">
+                    <a href="index.html" class="logo__link" aria-label="Логотип R.olio">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav" aria-label="Основная навигация">
+                    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Меню">
+                        <span class="nav__toggle-icon"></span>
+                    </button>
+                    <ul class="nav__list" id="nav-menu">
+                        <li class="nav__item">
+                            <a href="#products" class="nav__link">Масло</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">О нас</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#reviews" class="nav__link">Отзывы</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#delivery" class="nav__link">Оплата и доставка</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contacts" class="nav__link">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <!-- Cart Icon с изображением из макета -->
+                <div class="cart">
+                    <button class="cart__btn" aria-label="Корзина">
+                        <span class="cart__icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <!-- Product Image с эллипсами и бутылкой -->
+                    <div class="hero__image">
+                        <div class="product-container">
+                            <!-- Эллипсы из макета -->
+                            <div class="ellipse ellipse--large"></div>
+                            <div class="ellipse ellipse--small"></div>
+                            
+                            <!-- Бутылка масла -->
+                            <div class="product-bottle"></div>
+                            
+                            <!-- Помидоры -->
+                            <div class="product-tomatoes"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Текстовый блок -->
+                    <div class="hero__text">
+                        <h1 id="hero-title" class="hero__title">Масло "Для салата"</h1>
+                        <p class="hero__description">
+                            Название говорит само за себя. Это идеальная заправка, которая даже скучной и привычной капусте придаст неповторимый вкус и аромат.
+                        </p>
+                        
+                        <!-- Quantity Selector -->
+                        <div class="quantity">
+                            <button class="quantity__btn quantity__btn--minus" aria-label="Уменьшить количество">
+                                <span>-</span>
+                            </button>
+                            <div class="quantity__value" aria-live="polite">2</div>
+                            <button class="quantity__btn quantity__btn--plus" aria-label="Увеличить количество">
+                                <span>+</span>
+                            </button>
+                        </div>
+                        
+                        <!-- Buttons -->
+                        <div class="hero__buttons">
+                            <a href="#details" class="btn btn--outline" aria-label="Подробнее о масле">ПОДРОБНЕЕ</a>
+                            <button class="btn btn--primary" aria-label="Добавить в корзину">В КОРЗИНУ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section section--products" aria-labelledby="products-title">
+            <div class="container">
+                <h2 id="products-title" class="section__title">Другие масла</h2>
+                <div class="products-grid">
+                    <!-- Products will be loaded via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section section--about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section__title">О нас</h2>
+                <div class="about__content">
+                    <p>Мы производим качественное оливковое масло с 2010 года. Наше производство расположено в экологически чистом регионе.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="section section--reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <h2 id="reviews-title" class="section__title">Отзывы</h2>
+                <div class="reviews-slider">
+                    <!-- Reviews will be loaded via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery Section -->
+        <section id="delivery" class="section section--delivery" aria-labelledby="delivery-title">
+            <div class="container">
+                <h2 id="delivery-title" class="section__title">Оплата и доставка</h2>
+                <div class="delivery__content">
+                    <p>Доставка по всей России. Оплата при получении или онлайн.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacts Section -->
+        <section id="contacts" class="section section--contacts" aria-labelledby="contacts-title">
+            <div class="container">
+                <h2 id="contacts-title" class="section__title">Контакты</h2>
+                <div class="contacts__content">
+                    <p>Телефон: (095) 204-16-59</p>
+                    <p>Email: info@rollo.ru</p>
+                    <p>Сайт: www.rollo.ru</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo__link">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <div class="footer__nav">
+                    <nav aria-label="Дополнительная навигация">
+                        <ul>
+                            <li><a href="grid.html">Галерея</a></li>
+                            <li><a href="form.html">Регистрация</a></li>
+                            <li><a href="#privacy">Политика конфиденциальности</a></li>
+                            <li><a href="#terms">Условия использования</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><span>FB</span></a>
+                    <a href="#" aria-label="Instagram"><span>IG</span></a>
+                    <a href="#" aria-label="Telegram"><span>TG</span></a>
+                </div>
+                
+                <div class="footer__copyright">
+                    <p>&copy; 2025 R.olio. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+</footer>
+</body>
+</html>
