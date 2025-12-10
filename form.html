@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация | R.olio</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=El+Messiri:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/form.css">
+    
+    <!-- JavaScript -->
+    <script src="js/form.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link" tabindex="0">Перейти к основному содержанию</a>
+    
+    <!-- Same Header as index.html -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <a href="index.html" class="logo__link" aria-label="Логотип R.olio">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <nav class="nav" aria-label="Основная навигация">
+                    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Меню">
+                        <span class="nav__toggle-icon"></span>
+                    </button>
+                    <ul class="nav__list" id="nav-menu">
+                        <li class="nav__item">
+                            <a href="index.html" class="nav__link">Главная</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="grid.html" class="nav__link">Галерея</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#registration" class="nav__link">Регистрация</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Registration Form -->
+    <main id="main-content" class="main">
+        <section id="registration" class="section section--form" aria-labelledby="form-title">
+            <div class="container container--narrow">
+                <h1 id="form-title" class="section__title">Регистрация нового пользователя</h1>
+                <p class="section__description">Присоединяйтесь к сообществу любителей качественных оливковых масел</p>
+                
+                <form id="registration-form" class="registration-form" action="https://httpbin.org/post" method="POST" novalidate>
+                    <!-- Name Field -->
+                    <div class="form-group">
+                        <label for="name" class="form-label">
+                            Имя
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            <span class="visually-hidden">обязательное поле</span>
+                        </label>
+                        <input type="text" 
+                               id="name" 
+                               name="name" 
+                               class="form-input" 
+                               placeholder="Например: Иван"
+                               required
+                               minlength="2"
+                               maxlength="50"
+                               aria-describedby="name-hint">
+                        <div id="name-hint" class="form-hint">Минимум 2 символа, только буквы</div>
+                        <div class="error-message" id="name-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">
+                            Email
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            <span class="visually-hidden">обязательное поле</span>
+                        </label>
+                        <input type="email" 
+                               id="email" 
+                               name="email" 
+                               class="form-input" 
+                               placeholder="Например: ivan@example.com"
+                               required
+                               aria-describedby="email-hint">
+                        <div id="email-hint" class="form-hint">Введите корректный email адрес</div>
+                        <div class="error-message" id="email-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Password Field -->
+                    <div class="form-group">
+                        <label for="password" class="form-label">
+                            Пароль
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            <span class="visually-hidden">обязательное поле</span>
+                        </label>
+                        <div class="password-wrapper">
+                            <input type="password" 
+                                   id="password" 
+                                   name="password" 
+                                   class="form-input" 
+                                   placeholder="Не менее 8 символов"
+                                   required
+                                   minlength="8"
+                                   aria-describedby="password-hint">
+                            <button type="button" 
+                                    class="password-toggle" 
+                                    aria-label="Показать пароль"
+                                    aria-controls="password"
+                                    aria-expanded="false">
+                                👁️
+                            </button>
+                        </div>
+                        <div id="password-hint" class="form-hint">Минимум 8 символов</div>
+                        <div class="error-message" id="password-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Confirm Password Field -->
+                    <div class="form-group">
+                        <label for="confirm-password" class="form-label">
+                            Подтверждение пароля
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            <span class="visually-hidden">обязательное поле</span>
+                        </label>
+                        <div class="password-wrapper">
+                            <input type="password" 
+                                   id="confirm-password" 
+                                   name="confirm-password" 
+                                   class="form-input" 
+                                   placeholder="Повторите пароль"
+                                   required
+                                   aria-describedby="confirm-password-hint">
+                            <button type="button" 
+                                    class="password-toggle" 
+                                    aria-label="Показать пароль"
+                                    aria-controls="confirm-password"
+                                    aria-expanded="false">
+                                👁️
+                            </button>
+                        </div>
+                        <div id="confirm-password-hint" class="form-hint">Пароли должны совпадать</div>
+                        <div class="error-message" id="confirm-password-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Terms Agreement -->
+                    <div class="form-group form-group--checkbox">
+                        <input type="checkbox" 
+                               id="terms" 
+                               name="terms" 
+                               class="form-checkbox" 
+                               required
+                               aria-describedby="terms-hint">
+                        <label for="terms" class="form-label form-label--checkbox">
+                            Я соглашаюсь с 
+                            <a href="#terms" class="form-link">условиями использования</a>
+                            и
+                            <a href="#privacy" class="form-link">политикой конфиденциальности</a>
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            <span class="visually-hidden">обязательное поле</span>
+                        </label>
+                        <div id="terms-hint" class="form-hint">Необходимо принять условия</div>
+                        <div class="error-message" id="terms-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Newsletter Subscription -->
+                    <div class="form-group form-group--checkbox">
+                        <input type="checkbox" 
+                               id="newsletter" 
+                               name="newsletter" 
+                               class="form-checkbox">
+                        <label for="newsletter" class="form-label form-label--checkbox">
+                            Хочу получать новости и специальные предложения
+                        </label>
+                    </div>
+                    
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn--primary btn--large">
+                            Зарегистрироваться
+                        </button>
+                        <button type="reset" class="btn btn--outline btn--large">
+                            Сбросить форму
+                        </button>
+                    </div>
+                    
+                    <!-- Required Fields Note -->
+                    <div class="form-note">
+                        <p>
+                            <span class="required-indicator" aria-hidden="true">*</span>
+                            Обязательные поля
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Same Footer as index.html -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo__link">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <div class="footer__nav">
+                    <nav aria-label="Дополнительная навигация">
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="grid.html">Галерея</a></li>
+                            <li><a href="form.html">Регистрация</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><span>FB</span></a>
+                    <a href="#" aria-label="Instagram"><span>IG</span></a>
+                    <a href="#" aria-label="Telegram"><span>TG</span></a>
+                </div>
+                
+                <div class="footer__copyright">
+                    <p>&copy; 2025 R.olio. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

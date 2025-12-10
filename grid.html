@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея продуктов | R.olio</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=El+Messiri:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/grid.css">
+    
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link" tabindex="0">Перейти к основному содержанию</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <a href="index.html" class="logo__link" aria-label="Логотип R.olio">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <nav class="nav" aria-label="Основная навигация">
+                    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Меню">
+                        <span class="nav__toggle-icon"></span>
+                    </button>
+                    <ul class="nav__list" id="nav-menu" role="menubar">
+                        <li class="nav__item">
+                            <a href="index.html" class="nav__link" role="menuitem">Главная</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#gallery" class="nav__link" role="menuitem">Галерея</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="form.html" class="nav__link" role="menuitem">Регистрация</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Grid Gallery -->
+    <main id="main-content" class="main">
+        <section id="gallery" class="section" aria-labelledby="gallery-title">
+            <div class="container container--narrow">
+                <h1 id="gallery-title" class="section__title">Галерея наших продуктов</h1>
+                <p class="section__description">Наши масла созданы с любовью и вниманием к деталям.</p>
+                
+                <div class="gallery-grid">
+                    <!-- Product 1 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?w=600&h=600&fit=crop" alt="Оливковое масло с базиликом" loading="lazy">
+                            <a href="#product1" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с базиликом</h3>
+                            <p class="gallery-item__description">Ароматное масло для итальянских блюд</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 2 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1562324613-1e0c7f9095c8?w=600&h=600&fit=crop" alt="Оливковое масло с чесноком" loading="lazy">
+                            <a href="#product2" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с чесноком</h3>
+                            <p class="gallery-item__description">Пикантное масло для мясных блюд</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 3 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1519733835-04f8d5d9f14a?w=600&h=600&fit=crop" alt="Оливковое масло с розмарином" loading="lazy">
+                            <a href="#product3" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с розмарином</h3>
+                            <p class="gallery-item__description">Ароматное масло для выпечки</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 4 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&h=600&fit=crop" alt="Оливковое масло с чили" loading="lazy">
+                            <a href="#product4" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с чили</h3>
+                            <p class="gallery-item__description">Острое масло для любителей пикантного</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 5 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&h=600&fit=crop" alt="Оливковое масло с лимоном" loading="lazy">
+                            <a href="#product5" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с лимоном</h3>
+                            <p class="gallery-item__description">Освежающее масло для рыбы и морепродуктов</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 6 -->
+                    <article class="gallery-item">
+                        <div class="gallery-item__image">
+                            <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?w=600&h=600&fit=crop" alt="Оливковое масло с трюфелем" loading="lazy">
+                            <a href="#product6" class="gallery-item__btn btn btn--primary">Подробнее</a>
+                        </div>
+                        <div class="gallery-item__content">
+                            <h3 class="gallery-item__title">Масло с трюфелем</h3>
+                            <p class="gallery-item__description">Элитное масло для особых случаев</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo__link" aria-label="Логотип R.olio">
+                        <div class="logo__image">
+                            <div class="logo__part logo__part--top"></div>
+                            <div class="logo__part logo__part--bottom"></div>
+                        </div>
+                        <span class="logo__text">R.olio</span>
+                    </a>
+                </div>
+                
+                <div class="footer__nav">
+                    <nav aria-label="Дополнительная навигация">
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="grid.html">Галерея</a></li>
+                            <li><a href="form.html">Регистрация</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><span>FB</span></a>
+                    <a href="#" aria-label="Instagram"><span>IG</span></a>
+                    <a href="#" aria-label="Telegram"><span>TG</span></a>
+                </div>
+                
+                <div class="footer__copyright">
+                    <p>&copy; 2024 R.olio. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
